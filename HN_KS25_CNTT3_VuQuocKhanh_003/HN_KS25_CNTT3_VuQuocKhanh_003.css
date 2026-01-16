@@ -1,0 +1,164 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.header {
+  background-color: #764ba2;
+  color: #ffffff;
+  padding: 20px;
+  font-size: 25px;
+  text-align: center;
+}
+.icon-star {
+  position: absolute;
+  width: 480px;
+  font-size: 100px;
+  box-shadow: rgba(0, 0, 0, 0.8);
+}
+.icon-moon {
+  position: absolute;
+  font-size: 75px;
+  margin-left: 1100px;
+  margin-top: 165px;
+  box-shadow: rgba(0, 0, 0, 0.8);
+}
+.title {
+}
+.button {
+  padding: 15px 30px;
+  border-radius: 30px;
+  width: 200px;
+  background-color: #f093fb;
+  color: #ffffff;
+}
+.button:hover {
+  background-color: #ff6b9d;
+}
+.main {
+  background-color: #0a0e27;
+}
+.menu {
+  padding: 20px;
+}
+.menu h2 {
+  color: #ffd93d;
+}
+.menu p {
+  color: #ffffff;
+}
+.list {
+}
+.card {
+  background-color: #2a5298;
+  padding: 20px;
+  width: 700px;
+  border: 1px solid #4a69bd;
+  border-radius: 20px;
+  margin: 20px 100px 30px 400px;
+}
+.note {
+  background-color: #40608f;
+  border-radius: 10px;
+  padding: 5px 10px;
+  border-left: 4px solid #ffd93d;
+}
+.compare {
+  text-align: center;
+  padding: 20px;
+  width: 700px;
+  border-radius: 20px;
+  margin: 10px 100px 30px 400px;
+  color: #ffffff;
+}
+.compare h2 {
+  color: #ffd93d;
+}
+.table-header {
+  background-color: #764ba2;
+}
+.table-body {
+  background-color: #1a3363;
+}
+.table-body:hover {
+  background-color: #314a8c;
+}
+.boder {
+  border: 3px solid #1a3363;
+  border-radius: 20px;
+  padding: 5px;
+  width: 760px;
+  height: 400px;
+}
+.slogan {
+  text-align: center;
+  padding: 20px;
+  width: 800px;
+  font-size: large;
+  border-radius: 20px;
+  margin: 20px 100px 30px 380px;
+  color: #ffffff;
+  background-color: #f5576c;
+}
+.form-sign-up {
+  background-color: #1e3c72;
+  padding: 20px;
+  width: 700px;
+  border: 1px solid #4a69bd;
+  border-radius: 20px;
+  margin: 20px 100px 30px 400px;
+}
+.form-sign-up h2 {
+  color: #ffd93d;
+}
+
+.form-sign-up p {
+  color: #ffffff;
+}
+.form-sign-up {
+}
+.label {
+  color: #ffd93d;
+  padding: 10px;
+}
+.input {
+  padding: 10px 500px 20px 10px;
+  background-color: #355080;
+  color: #9195a9;
+  border: 1px solid #405c9e;
+  border-radius: 15px;
+}
+.radio {
+  background-color: #354c6c;
+  color: #9195a9;
+  border: 1px solid #405c9e;
+  border-radius: 15px;
+  padding: 10px;
+}
+.submit {
+  padding: 15px 30px;
+  border-radius: 30px;
+  width: 200px;
+  background-color: #f093fb;
+  color: #ffffff;
+  margin-top: 20px;
+  font-size: large;
+}
+.submit:hover {
+  background-color: #ff6b9d;
+}
+.footer {
+  background-color: #0a0e27;
+  text-align: center;
+  padding: 0px 10px 0px 10px;
+  border-top: 3px solid #4a69bd;
+}
+.footer h4 {
+  color: #ffffff;
+}
+.footer p {
+  color: #b2b3bb;
+}
+.box-footer {
+  padding: 0px 10px 10px 10px;
+}
